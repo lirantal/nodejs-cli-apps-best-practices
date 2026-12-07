@@ -1323,6 +1323,7 @@ CLI projects often need supporting tools beyond the libraries and frameworks use
 * https://clig.dev/
 * https://primer.style/cli/getting-started/principles
 * [@simonplend](https://twitter.com/simonplend) and [@dolearning](https://twitter.com/dolearning/)'s [workshop on crafting human friendly CLIs](https://github.com/simonplend/workshop-crafting-human-friendly-clis)
+* [SpecStream](https://specstream.ai/data) : Live web data engine offering cited web search, clean URL extraction, and 24.57M+ structured CSV datasets across 140+ families via REST API and MCP.
 
 <!-- markdownlint-disable -->
 
